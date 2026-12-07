@@ -1,0 +1,8 @@
+
+body{background:#080d18;color:white;font-family:Arial;text-align:center;padding:50px 15px}
+main{max-width:500px;margin:auto;background:#151f30;padding:35px;border-radius:15px}
+span{color:#00d9ff}
+input{padding:14px;width:55%;border:0;border-radius:5px}
+button{padding:14px;background:#00d9ff;border:0;border-radius:5px;cursor:pointer}
+.weather{background:#202d40;padding:25px;margin-top:25px;border-radius:12px}
+.weather h1{font-size:55px;color:#00d9ff}
